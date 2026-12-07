@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Liaison TikTok - Clap-it Clipping</title>
+    <link rel="stylesheet" href="/relais.css" />
+  </head>
+  <body>
+    <main>
+      <p class="marque">Clap-it Clipping</p>
+
+      <section id="etat-attente">
+        <h1>Liaison du compte TikTok</h1>
+        <p>Un instant…</p>
+      </section>
+
+      <section id="etat-reussi" hidden>
+        <h1>C’est réussi</h1>
+        <p>TikTok a donné son accord. Retour vers l’outil…</p>
+        <p class="suite"><a id="lien-outil" href="#">Revenir à l’outil</a> si rien ne se passe.</p>
+      </section>
+
+      <section id="etat-refuse" hidden>
+        <h1>La liaison n’a pas abouti</h1>
+        <p>TikTok n’a pas donné son accord, ou la demande a été annulée. Rien n’a été relié.</p>
+        <p class="suite"><a id="lien-comptes" href="#">Revenir à l’outil</a> pour recommencer.</p>
+      </section>
+
+      <section id="etat-vide" hidden>
+        <h1>Rien à voir ici</h1>
+        <p>
+          Cette page sert seulement à relier un compte TikTok à l’outil interne de Clap-it. Elle
+          s’ouvre toute seule pendant la liaison.
+        </p>
+      </section>
+
+      <noscript>
+        <p>Cette page a besoin de JavaScript pour revenir à l’outil.</p>
+      </noscript>
+
+      <p class="pied">Un outil Clap-it</p>
+    </main>
+    <script src="retour.js"></script>
+  </body>
+</html>
